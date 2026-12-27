@@ -1,0 +1,9 @@
+[package]
+name = "clipclean"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+arboard = "3.4"
+regex = "1.10"
+auto-launch = "0.5"
